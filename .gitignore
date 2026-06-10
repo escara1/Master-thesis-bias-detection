@@ -1,0 +1,17 @@
+# Ambienti Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dati grezzi e pesi pesanti
+data/
+datasets/
+*.pt
+*.pth
+*.tar.gz
+*.csv.gz
+
+# Output temporanei
+*.log
+.ipynb_checkpoints/
